@@ -318,7 +318,7 @@ Paste one page at a time into ChatGPT, Gemini or any AI image tool, with this li
 
 ## More prompts like these
 
-- [Valentine's Day Coloring Book Prompts](valentines-day-coloring-book-prompts.md)
+- [Valentine's Day Coloring Book Prompts for Kids & Adults](valentines-day-coloring-book-prompts.md)
 - [Autumn & Thanksgiving Coloring Book Prompts](autumn-thanksgiving-coloring-book-prompts.md)
 - [Alphabet ABC Coloring Book Prompts for Toddlers & Preschool](alphabet-abc-coloring-book-prompts.md)
 - [Numbers & Counting Coloring Book Prompts for Kids](numbers-counting-coloring-book-prompts.md)
