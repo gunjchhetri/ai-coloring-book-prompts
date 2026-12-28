@@ -29,7 +29,7 @@
 | [Christmas Coloring Book Prompts for Kids & Adults](christmas-coloring-book-prompts.md) | 5 | 3-6, 6-9, 9-13, 13+ |
 | [Halloween Coloring Book Prompts for Kids & Adults](halloween-coloring-book-prompts.md) | 5 | 3-6, 6-9, 9-13, 13+ |
 | [Easter & Spring Coloring Book Prompts](easter-spring-coloring-book-prompts.md) | 5 | 3-6, 6-9, 9-13, 13+ |
-| [Valentine's Day Coloring Book Prompts](valentines-day-coloring-book-prompts.md) | 5 | 3-6, 6-9, 9-13, 13+ |
+| [Valentine's Day Coloring Book Prompts for Kids & Adults](valentines-day-coloring-book-prompts.md) | 5 | 3-6, 6-9, 9-13, 13+ |
 | [Autumn & Thanksgiving Coloring Book Prompts](autumn-thanksgiving-coloring-book-prompts.md) | 5 | 3-6, 6-9, 9-13, 13+ |
 | [Alphabet ABC Coloring Book Prompts for Toddlers & Preschool](alphabet-abc-coloring-book-prompts.md) | 5 | 3-6, 6-9, 13+ |
 | [Numbers & Counting Coloring Book Prompts for Kids](numbers-counting-coloring-book-prompts.md) | 5 | 3-6, 6-9 |

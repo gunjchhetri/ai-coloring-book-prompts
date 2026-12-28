@@ -10600,7 +10600,7 @@
     {
      "slug": "valentines-day-coloring-book-prompts",
      "urlSlug": "valentines-day",
-     "title": "Valentine's Day Coloring Book Prompts",
+     "title": "Valentine's Day Coloring Book Prompts for Kids & Adults",
      "theme": "Valentine's Day Coloring Book",
      "metaDescription": "Valentine's Day coloring page prompts for five 24-page books, written page by page: toddler animals, kind classmates, kawaii treats, romance and hearts.",
      "intro": "Valentine's Day coloring books are a quick, high-volume seasonal sale: parents add them to valentine baskets, teachers hand them out in class, and adults buy romantic books for themselves or a partner. Here are five Valentine's Day coloring books of 24 pages each: cute animals with hearts for toddlers, classroom friendship and kindness, kawaii sweet treats for tweens, romantic places for adults, and an intricate book of heart, rose and love-bird mandalas. Each one is written out page by page, so you can paste one page at a time into ChatGPT, Gemini or any AI image tool, or copy all 24 and make the whole book.",
@@ -10618,7 +10618,7 @@
       "Animal pairs (bears hugging, otters holding hands) are the most popular toddler Valentine subjects.",
       "Publish in early January; the sales window closes on February 14."
      ],
-     "index": false,
+     "index": true,
      "ages": [
       "3-6",
       "6-9",

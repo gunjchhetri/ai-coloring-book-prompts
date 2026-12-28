@@ -323,7 +323,7 @@ Paste one page at a time into ChatGPT, Gemini or any AI image tool, with this li
 - [Christmas Coloring Book Prompts for Kids & Adults](christmas-coloring-book-prompts.md)
 - [Halloween Coloring Book Prompts for Kids & Adults](halloween-coloring-book-prompts.md)
 - [Easter & Spring Coloring Book Prompts](easter-spring-coloring-book-prompts.md)
-- [Valentine's Day Coloring Book Prompts](valentines-day-coloring-book-prompts.md)
+- [Valentine's Day Coloring Book Prompts for Kids & Adults](valentines-day-coloring-book-prompts.md)
 
 ---
 
